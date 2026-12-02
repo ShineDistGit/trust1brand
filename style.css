@@ -367,38 +367,80 @@ TOOTHBRUSH SECTION
     text-align:center;
 }
 
-.swiper{
+.toothbrush-category{
 
-    max-width:900px;
+    margin-bottom:80px;
+}
+
+.brush-category-title{
+
+    font-size:36px;
+
+    color:#d91b79;
+
+    margin-bottom:40px;
+
+    text-align:center;
+}
+
+.brush-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+    max-width:1200px;
 
     margin:auto;
 }
 
-.swiper-slide{
+.brush-card{
 
-    padding:20px;
+    background:white;
+
+    border-radius:24px;
+
+    padding:30px;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.06);
+
+    transition:.3s;
+
+    text-align:center;
 }
 
-.swiper-slide img{
+.brush-card:hover{
 
-    width:420px;
+    transform:
+    translateY(-12px);
+
+    box-shadow:
+    0 20px 45px rgba(0,0,0,.12);
+}
+
+.brush-card img{
+
+    height:260px;
 
     margin:auto;
+
+    animation:
+    floatHero 5s ease-in-out infinite;
 }
 
-.swiper-slide h3{
+.brush-card h4{
 
-    margin-top:25px;
+    margin-top:20px;
 
     font-size:28px;
+
+    color:#111;
 }
 
-.swiper-slide p{
-
-    color:#666;
-
-    margin-top:12px;
-}
 
 /* ==========================
 DESIGN SECTION
