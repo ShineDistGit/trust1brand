@@ -290,7 +290,7 @@ WHY TRUST1
 
 .why-trust1{
 
-    background:#f8f9fb;
+    background:white;
 }
 
 .trust-list{
@@ -635,6 +635,11 @@ MOUTHWASH
 .mouthwash-card h3{
 
     margin-top:25px;
+}
+
+#about{
+
+    background:#f8f9fb;
 }
 
 /* ==========================
