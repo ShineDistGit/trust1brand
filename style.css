@@ -462,6 +462,45 @@ DESIGN SECTION
     max-width:1600px;
 
     margin:auto;
+
+    align-items:start;
+}
+
+.mouthwash-showcase{
+
+    text-align:center;
+
+    margin-bottom:40px;
+}
+
+.mouthwash-showcase img{
+
+    height:350px;
+
+    margin:auto;
+
+    animation:
+    floatHero 6s ease-in-out infinite;
+}
+
+.mouthwash-column{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+}
+
+.showcase-title{
+
+    text-align:center;
+
+    color:#d91b79;
+
+    font-size:38px;
+
+    margin-bottom:30px;
 }
 
 .product-showcase{
