@@ -454,6 +454,19 @@ TOOTHBRUSH SECTION
     margin-bottom:60px;
 }
 
+.mouthwash-benefits-bar{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:16px;
+
+    margin-bottom:60px;
+}
+
 .feature-pill{
 
     display:flex;
