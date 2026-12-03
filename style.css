@@ -455,15 +455,24 @@ DESIGN SECTION
 
     display:grid;
 
-    grid-template-columns:1fr auto 1fr;
+    grid-template-columns:1fr 1fr;
+
+    gap:100px;
+
+    max-width:1600px;
+
+    margin:auto;
+}
+
+.product-showcase{
+
+    display:flex;
 
     align-items:center;
 
-    gap:80px;
+    justify-content:center;
 
-    max-width:1400px;
-
-    margin:auto;
+    gap:40px;
 }
 
 .feature-column{
