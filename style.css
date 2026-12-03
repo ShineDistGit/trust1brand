@@ -372,8 +372,10 @@ WHY TRUST1
 .trust-row:hover .trust-number{
 
     transform:
-    translateX(10px)
-    scale(1.12);
+    translateX(15px)
+    scale(1.2);
+
+    color:#d91b79;
 }
 
 /* ==========================
