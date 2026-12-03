@@ -339,7 +339,25 @@ WHY TRUST1
 
     color:#d91b79;
 
-    transform:translateX(10px);
+    transform:
+    translateX(10px);
+}
+
+.trust-row{
+
+    transition:.3s;
+}
+
+.trust-row:hover{
+
+    background:
+    rgba(217,27,121,.03);
+
+    border-radius:20px;
+
+    padding-left:20px;
+
+    padding-right:20px;
 }
 
 .trust-content p{
