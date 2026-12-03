@@ -650,7 +650,7 @@ ABOUT
 
     display:flex;
 
-    gap:40px;
+    gap:25px;
 
     align-items:flex-start;
 
@@ -663,20 +663,21 @@ ABOUT
 
 .story-label{
 
-    font-size:28px;
+    font-size:26px;
 
     font-weight:800;
 
     color:#d91b79;
 
-    flex:0 0 280px;
-}
+    flex:0 0 220px;
 
+    letter-spacing:1px;
+}
 .story-content{
 
     flex:1;
 
-    font-size:18px;
+    font-size:20px;
 
     line-height:1.9;
 
